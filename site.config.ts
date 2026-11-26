@@ -124,6 +124,10 @@ export default siteConfig({
     '/tekion-appendix-iot-hardware-threat-modeling': '3d12072f672b8132913efb79f50e3d73',
     '/tekion-22-round-2-preparation-toolkit': '3d32072f672b813db6ecc4b8c1ad4c0c',
     '/tekion-23-offensive-tooling-arsenal': '3d32072f672b81a6b795c426034a7b65'
+
+    // ===== Digantara (company) =====
+  '/digantara-security-engineer-2': '4242072f672b817caa1fd7413b30f494',
+  '/digantara-round-1-exploratory-round': '4242072f672b81b997e9f0e4543cfb2c',
   },
 
   // whether to use the default notion navigation style or a custom one with links to
